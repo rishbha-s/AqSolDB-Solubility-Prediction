@@ -1,0 +1,8 @@
+﻿Item,Count
+Rows before cleaning,9982
+Rows after cleaning,9982
+Exact duplicate rows removed,0
+Name values trimmed,55
+SMILES values trimmed,40
+Missing values in final data,0
+Infinite values in numeric columns,0

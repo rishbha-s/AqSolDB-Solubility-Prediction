@@ -1,0 +1,4 @@
+Model,CV RMSE,Best Parameters
+Gradient Boosting,1.1708820231023167,"{'model__l2_regularization': np.float64(1.668543055695109), 'model__learning_rate': np.float64(0.03857268632985231), 'model__max_iter': 280, 'model__max_leaf_nodes': 36, 'model__min_samples_leaf': 11}"
+Extra Trees,1.174166062260037,"{'model__max_depth': 30, 'model__max_features': np.float64(0.9653210534109117), 'model__min_samples_leaf': 2}"
+Random Forest,1.1793256167219401,"{'model__max_depth': 20, 'model__max_features': np.float64(0.41235069657748147), 'model__min_samples_leaf': 2}"
