@@ -1,0 +1,1201 @@
+Model,Fold,Group,Repeat,RMSE_Increase
+Full,1,Lipophilicity,1,1.025520136092409
+Full,1,Lipophilicity,2,1.0117287046525512
+Full,1,Lipophilicity,3,0.9945770333728874
+Full,1,Lipophilicity,4,1.0305454203063855
+Full,1,Lipophilicity,5,1.0449417478262868
+Full,1,Lipophilicity,6,1.0609441886109598
+Full,1,Lipophilicity,7,1.0204013693939165
+Full,1,Lipophilicity,8,1.0019545802843823
+Full,1,Lipophilicity,9,1.0356284263794124
+Full,1,Lipophilicity,10,1.0159495637804672
+Full,1,Lipophilicity,11,1.0297944204929728
+Full,1,Lipophilicity,12,1.0062317700781342
+Full,1,Lipophilicity,13,1.0226001106068496
+Full,1,Lipophilicity,14,1.0416163222759247
+Full,1,Lipophilicity,15,1.0183071827092915
+Full,1,Lipophilicity,16,1.039977389133303
+Full,1,Lipophilicity,17,1.0429124802674647
+Full,1,Lipophilicity,18,1.0535049153081089
+Full,1,Lipophilicity,19,1.0337469324296344
+Full,1,Lipophilicity,20,1.021996219255117
+Full,1,Molecular Size and Refractivity,1,0.03394203077903091
+Full,1,Molecular Size and Refractivity,2,0.026976195435524652
+Full,1,Molecular Size and Refractivity,3,0.029167556760614
+Full,1,Molecular Size and Refractivity,4,0.035758116933444106
+Full,1,Molecular Size and Refractivity,5,0.03986776663874336
+Full,1,Molecular Size and Refractivity,6,0.03124689583297202
+Full,1,Molecular Size and Refractivity,7,0.038248061669314604
+Full,1,Molecular Size and Refractivity,8,0.0329543665796892
+Full,1,Molecular Size and Refractivity,9,0.03378463765658357
+Full,1,Molecular Size and Refractivity,10,0.03196091867822137
+Full,1,Molecular Size and Refractivity,11,0.03729153804269947
+Full,1,Molecular Size and Refractivity,12,0.037632175077384034
+Full,1,Molecular Size and Refractivity,13,0.041903589458250234
+Full,1,Molecular Size and Refractivity,14,0.029512691713156736
+Full,1,Molecular Size and Refractivity,15,0.04287779431310368
+Full,1,Molecular Size and Refractivity,16,0.04705612117184077
+Full,1,Molecular Size and Refractivity,17,0.034517903071723643
+Full,1,Molecular Size and Refractivity,18,0.03320278662744569
+Full,1,Molecular Size and Refractivity,19,0.03351691202188034
+Full,1,Molecular Size and Refractivity,20,0.034047655119484044
+Full,1,Polarity and Hydrogen Bonding,1,0.07820460852489397
+Full,1,Polarity and Hydrogen Bonding,2,0.07492903525947092
+Full,1,Polarity and Hydrogen Bonding,3,0.06483820598462409
+Full,1,Polarity and Hydrogen Bonding,4,0.05673252449558741
+Full,1,Polarity and Hydrogen Bonding,5,0.05931549174881823
+Full,1,Polarity and Hydrogen Bonding,6,0.050834709435047754
+Full,1,Polarity and Hydrogen Bonding,7,0.08713788366612141
+Full,1,Polarity and Hydrogen Bonding,8,0.07830004465368967
+Full,1,Polarity and Hydrogen Bonding,9,0.0747410132053834
+Full,1,Polarity and Hydrogen Bonding,10,0.05523439888755355
+Full,1,Polarity and Hydrogen Bonding,11,0.07546819190226817
+Full,1,Polarity and Hydrogen Bonding,12,0.06991904536807925
+Full,1,Polarity and Hydrogen Bonding,13,0.0821178615050544
+Full,1,Polarity and Hydrogen Bonding,14,0.06408341049493382
+Full,1,Polarity and Hydrogen Bonding,15,0.07684450057094283
+Full,1,Polarity and Hydrogen Bonding,16,0.07836862545955858
+Full,1,Polarity and Hydrogen Bonding,17,0.06764701288785258
+Full,1,Polarity and Hydrogen Bonding,18,0.06053390200081854
+Full,1,Polarity and Hydrogen Bonding,19,0.06804813872009063
+Full,1,Polarity and Hydrogen Bonding,20,0.059452971237757946
+Full,1,Ring Structure,1,0.0
+Full,1,Ring Structure,2,0.0
+Full,1,Ring Structure,3,0.0
+Full,1,Ring Structure,4,0.0
+Full,1,Ring Structure,5,0.0
+Full,1,Ring Structure,6,0.0
+Full,1,Ring Structure,7,0.0
+Full,1,Ring Structure,8,0.0
+Full,1,Ring Structure,9,0.0
+Full,1,Ring Structure,10,0.0
+Full,1,Ring Structure,11,0.0
+Full,1,Ring Structure,12,0.0
+Full,1,Ring Structure,13,0.0
+Full,1,Ring Structure,14,0.0
+Full,1,Ring Structure,15,0.0
+Full,1,Ring Structure,16,0.0
+Full,1,Ring Structure,17,0.0
+Full,1,Ring Structure,18,0.0
+Full,1,Ring Structure,19,0.0
+Full,1,Ring Structure,20,0.0
+Full,1,Topology and Complexity,1,0.05430144591781216
+Full,1,Topology and Complexity,2,0.053374263764236374
+Full,1,Topology and Complexity,3,0.047863372645775004
+Full,1,Topology and Complexity,4,0.05830803594506595
+Full,1,Topology and Complexity,5,0.06799865031935648
+Full,1,Topology and Complexity,6,0.05051725900290338
+Full,1,Topology and Complexity,7,0.06208619252816061
+Full,1,Topology and Complexity,8,0.0527110306205526
+Full,1,Topology and Complexity,9,0.0681326976185983
+Full,1,Topology and Complexity,10,0.05295241046624699
+Full,1,Topology and Complexity,11,0.06702825545044622
+Full,1,Topology and Complexity,12,0.05711279464827801
+Full,1,Topology and Complexity,13,0.061746358229732734
+Full,1,Topology and Complexity,14,0.053503062952263036
+Full,1,Topology and Complexity,15,0.07813818729027089
+Full,1,Topology and Complexity,16,0.06214544866573224
+Full,1,Topology and Complexity,17,0.06682196942724583
+Full,1,Topology and Complexity,18,0.06430379017330867
+Full,1,Topology and Complexity,19,0.06888703194618373
+Full,1,Topology and Complexity,20,0.05851596048020824
+Full,1,Molecular Flexibility,1,0.02495759223402072
+Full,1,Molecular Flexibility,2,0.016405934177505466
+Full,1,Molecular Flexibility,3,0.01875948999496202
+Full,1,Molecular Flexibility,4,0.019527563130446124
+Full,1,Molecular Flexibility,5,0.020348841226230374
+Full,1,Molecular Flexibility,6,0.023842286873887786
+Full,1,Molecular Flexibility,7,0.02453885472512407
+Full,1,Molecular Flexibility,8,0.013336669641521914
+Full,1,Molecular Flexibility,9,0.012548193012090425
+Full,1,Molecular Flexibility,10,0.020138142407070014
+Full,1,Molecular Flexibility,11,0.020430689062243435
+Full,1,Molecular Flexibility,12,0.01868582069783531
+Full,1,Molecular Flexibility,13,0.011734243558588098
+Full,1,Molecular Flexibility,14,0.011405156926759363
+Full,1,Molecular Flexibility,15,0.016578413815443227
+Full,1,Molecular Flexibility,16,0.016679300558921528
+Full,1,Molecular Flexibility,17,0.014531355711150051
+Full,1,Molecular Flexibility,18,0.014172762314873522
+Full,1,Molecular Flexibility,19,0.0138399800495691
+Full,1,Molecular Flexibility,20,0.016949305438169082
+Reduced,1,Lipophilicity,1,1.002755769597508
+Reduced,1,Lipophilicity,2,0.9890254685678774
+Reduced,1,Lipophilicity,3,0.9872826564915735
+Reduced,1,Lipophilicity,4,1.0188732336665745
+Reduced,1,Lipophilicity,5,1.030240523018116
+Reduced,1,Lipophilicity,6,1.0459412913160535
+Reduced,1,Lipophilicity,7,1.0067306575816548
+Reduced,1,Lipophilicity,8,0.989533464691233
+Reduced,1,Lipophilicity,9,1.0281309163798469
+Reduced,1,Lipophilicity,10,0.9939285417446873
+Reduced,1,Lipophilicity,11,1.0123683924566045
+Reduced,1,Lipophilicity,12,0.9914515742188159
+Reduced,1,Lipophilicity,13,1.0141639544928596
+Reduced,1,Lipophilicity,14,1.0213831803876956
+Reduced,1,Lipophilicity,15,1.0149876940160403
+Reduced,1,Lipophilicity,16,1.0276500723927258
+Reduced,1,Lipophilicity,17,1.0205600859177735
+Reduced,1,Lipophilicity,18,1.0348852327711393
+Reduced,1,Lipophilicity,19,1.013420020512046
+Reduced,1,Lipophilicity,20,1.0010697632376087
+Reduced,1,Molecular Size and Refractivity,1,0.06436239554982714
+Reduced,1,Molecular Size and Refractivity,2,0.05673659154864996
+Reduced,1,Molecular Size and Refractivity,3,0.058538392215988
+Reduced,1,Molecular Size and Refractivity,4,0.06454168270307248
+Reduced,1,Molecular Size and Refractivity,5,0.06571096953087296
+Reduced,1,Molecular Size and Refractivity,6,0.05949864117829473
+Reduced,1,Molecular Size and Refractivity,7,0.06836846174370692
+Reduced,1,Molecular Size and Refractivity,8,0.06370056431291493
+Reduced,1,Molecular Size and Refractivity,9,0.06239816848075086
+Reduced,1,Molecular Size and Refractivity,10,0.0668362302792791
+Reduced,1,Molecular Size and Refractivity,11,0.06999151112257285
+Reduced,1,Molecular Size and Refractivity,12,0.06717348268802126
+Reduced,1,Molecular Size and Refractivity,13,0.07779313268938792
+Reduced,1,Molecular Size and Refractivity,14,0.058851971869263386
+Reduced,1,Molecular Size and Refractivity,15,0.06603656245779854
+Reduced,1,Molecular Size and Refractivity,16,0.08552083874270422
+Reduced,1,Molecular Size and Refractivity,17,0.060234441734184796
+Reduced,1,Molecular Size and Refractivity,18,0.06090487693029145
+Reduced,1,Molecular Size and Refractivity,19,0.06012008236151234
+Reduced,1,Molecular Size and Refractivity,20,0.06499614030940992
+Reduced,1,Polarity and Hydrogen Bonding,1,0.06034458934474274
+Reduced,1,Polarity and Hydrogen Bonding,2,0.057338723120402335
+Reduced,1,Polarity and Hydrogen Bonding,3,0.054044493181723996
+Reduced,1,Polarity and Hydrogen Bonding,4,0.040929641843914566
+Reduced,1,Polarity and Hydrogen Bonding,5,0.04170498440619219
+Reduced,1,Polarity and Hydrogen Bonding,6,0.03346912414283354
+Reduced,1,Polarity and Hydrogen Bonding,7,0.0605020265175078
+Reduced,1,Polarity and Hydrogen Bonding,8,0.05285805172186242
+Reduced,1,Polarity and Hydrogen Bonding,9,0.04969906081221476
+Reduced,1,Polarity and Hydrogen Bonding,10,0.04179920345465804
+Reduced,1,Polarity and Hydrogen Bonding,11,0.05249831242496317
+Reduced,1,Polarity and Hydrogen Bonding,12,0.049259638788338944
+Reduced,1,Polarity and Hydrogen Bonding,13,0.059904297406772056
+Reduced,1,Polarity and Hydrogen Bonding,14,0.05295686033545233
+Reduced,1,Polarity and Hydrogen Bonding,15,0.05399968945704503
+Reduced,1,Polarity and Hydrogen Bonding,16,0.06254657986569734
+Reduced,1,Polarity and Hydrogen Bonding,17,0.05201914102379812
+Reduced,1,Polarity and Hydrogen Bonding,18,0.043555979211339246
+Reduced,1,Polarity and Hydrogen Bonding,19,0.04957042650648247
+Reduced,1,Polarity and Hydrogen Bonding,20,0.04828372525142799
+Reduced,1,Ring Structure,1,0.0
+Reduced,1,Ring Structure,2,0.0
+Reduced,1,Ring Structure,3,0.0
+Reduced,1,Ring Structure,4,0.0
+Reduced,1,Ring Structure,5,0.0
+Reduced,1,Ring Structure,6,0.0
+Reduced,1,Ring Structure,7,0.0
+Reduced,1,Ring Structure,8,0.0
+Reduced,1,Ring Structure,9,0.0
+Reduced,1,Ring Structure,10,0.0
+Reduced,1,Ring Structure,11,0.0
+Reduced,1,Ring Structure,12,0.0
+Reduced,1,Ring Structure,13,0.0
+Reduced,1,Ring Structure,14,0.0
+Reduced,1,Ring Structure,15,0.0
+Reduced,1,Ring Structure,16,0.0
+Reduced,1,Ring Structure,17,0.0
+Reduced,1,Ring Structure,18,0.0
+Reduced,1,Ring Structure,19,0.0
+Reduced,1,Ring Structure,20,0.0
+Reduced,1,Topology and Complexity,1,0.06677252031355985
+Reduced,1,Topology and Complexity,2,0.0629460475728797
+Reduced,1,Topology and Complexity,3,0.05734474938519585
+Reduced,1,Topology and Complexity,4,0.07330546765624646
+Reduced,1,Topology and Complexity,5,0.07743783698814655
+Reduced,1,Topology and Complexity,6,0.05928882888847942
+Reduced,1,Topology and Complexity,7,0.07329444085578418
+Reduced,1,Topology and Complexity,8,0.06737657544749265
+Reduced,1,Topology and Complexity,9,0.07753479595036705
+Reduced,1,Topology and Complexity,10,0.06452745573429852
+Reduced,1,Topology and Complexity,11,0.07655460324682173
+Reduced,1,Topology and Complexity,12,0.06533630599796103
+Reduced,1,Topology and Complexity,13,0.07445657028543207
+Reduced,1,Topology and Complexity,14,0.06487362473033509
+Reduced,1,Topology and Complexity,15,0.0884074905556611
+Reduced,1,Topology and Complexity,16,0.0683385262141395
+Reduced,1,Topology and Complexity,17,0.0784184446716556
+Reduced,1,Topology and Complexity,18,0.07369900641423832
+Reduced,1,Topology and Complexity,19,0.0816260984600119
+Reduced,1,Topology and Complexity,20,0.06329393852710175
+Reduced,1,Molecular Flexibility,1,0.0
+Reduced,1,Molecular Flexibility,2,0.0
+Reduced,1,Molecular Flexibility,3,0.0
+Reduced,1,Molecular Flexibility,4,0.0
+Reduced,1,Molecular Flexibility,5,0.0
+Reduced,1,Molecular Flexibility,6,0.0
+Reduced,1,Molecular Flexibility,7,0.0
+Reduced,1,Molecular Flexibility,8,0.0
+Reduced,1,Molecular Flexibility,9,0.0
+Reduced,1,Molecular Flexibility,10,0.0
+Reduced,1,Molecular Flexibility,11,0.0
+Reduced,1,Molecular Flexibility,12,0.0
+Reduced,1,Molecular Flexibility,13,0.0
+Reduced,1,Molecular Flexibility,14,0.0
+Reduced,1,Molecular Flexibility,15,0.0
+Reduced,1,Molecular Flexibility,16,0.0
+Reduced,1,Molecular Flexibility,17,0.0
+Reduced,1,Molecular Flexibility,18,0.0
+Reduced,1,Molecular Flexibility,19,0.0
+Reduced,1,Molecular Flexibility,20,0.0
+Full,2,Lipophilicity,1,1.9417107929879747
+Full,2,Lipophilicity,2,1.9416877421584384
+Full,2,Lipophilicity,3,1.8874944248900458
+Full,2,Lipophilicity,4,1.9145408616677229
+Full,2,Lipophilicity,5,2.0035402119337267
+Full,2,Lipophilicity,6,1.9336463089897393
+Full,2,Lipophilicity,7,1.9131828743278165
+Full,2,Lipophilicity,8,1.9144932048461805
+Full,2,Lipophilicity,9,1.8684541003230668
+Full,2,Lipophilicity,10,1.860195513669909
+Full,2,Lipophilicity,11,1.9256591677327244
+Full,2,Lipophilicity,12,1.9198441026599913
+Full,2,Lipophilicity,13,1.9542436775889775
+Full,2,Lipophilicity,14,1.9133016840150556
+Full,2,Lipophilicity,15,1.8824801631103802
+Full,2,Lipophilicity,16,1.8753290059580354
+Full,2,Lipophilicity,17,1.909288047306781
+Full,2,Lipophilicity,18,1.948148625399176
+Full,2,Lipophilicity,19,1.9229809992589721
+Full,2,Lipophilicity,20,1.9083414579187827
+Full,2,Molecular Size and Refractivity,1,0.2807680485632458
+Full,2,Molecular Size and Refractivity,2,0.28517290032077947
+Full,2,Molecular Size and Refractivity,3,0.2611032460325886
+Full,2,Molecular Size and Refractivity,4,0.2501798528263597
+Full,2,Molecular Size and Refractivity,5,0.24152934560698158
+Full,2,Molecular Size and Refractivity,6,0.28697104939654583
+Full,2,Molecular Size and Refractivity,7,0.29920262578360957
+Full,2,Molecular Size and Refractivity,8,0.23539880153960624
+Full,2,Molecular Size and Refractivity,9,0.2610746359636207
+Full,2,Molecular Size and Refractivity,10,0.2356170198220111
+Full,2,Molecular Size and Refractivity,11,0.2734591484508333
+Full,2,Molecular Size and Refractivity,12,0.283085159291133
+Full,2,Molecular Size and Refractivity,13,0.30221776908102216
+Full,2,Molecular Size and Refractivity,14,0.2790927386389739
+Full,2,Molecular Size and Refractivity,15,0.22467632629383116
+Full,2,Molecular Size and Refractivity,16,0.2586930450373248
+Full,2,Molecular Size and Refractivity,17,0.2616218344288659
+Full,2,Molecular Size and Refractivity,18,0.22676464457160384
+Full,2,Molecular Size and Refractivity,19,0.26287854142489975
+Full,2,Molecular Size and Refractivity,20,0.263338026794689
+Full,2,Polarity and Hydrogen Bonding,1,0.21566668952912793
+Full,2,Polarity and Hydrogen Bonding,2,0.22136936531345408
+Full,2,Polarity and Hydrogen Bonding,3,0.22290595611141417
+Full,2,Polarity and Hydrogen Bonding,4,0.20126908019684175
+Full,2,Polarity and Hydrogen Bonding,5,0.21690931306054995
+Full,2,Polarity and Hydrogen Bonding,6,0.20475796177389682
+Full,2,Polarity and Hydrogen Bonding,7,0.22612007445847926
+Full,2,Polarity and Hydrogen Bonding,8,0.23928433448021313
+Full,2,Polarity and Hydrogen Bonding,9,0.21433384982529757
+Full,2,Polarity and Hydrogen Bonding,10,0.21388848646651848
+Full,2,Polarity and Hydrogen Bonding,11,0.22220564845711066
+Full,2,Polarity and Hydrogen Bonding,12,0.2255165452122363
+Full,2,Polarity and Hydrogen Bonding,13,0.2225245124570101
+Full,2,Polarity and Hydrogen Bonding,14,0.2383206687973054
+Full,2,Polarity and Hydrogen Bonding,15,0.21973153042825122
+Full,2,Polarity and Hydrogen Bonding,16,0.20375815270490727
+Full,2,Polarity and Hydrogen Bonding,17,0.21576585948173888
+Full,2,Polarity and Hydrogen Bonding,18,0.2097146030297663
+Full,2,Polarity and Hydrogen Bonding,19,0.1994262303534724
+Full,2,Polarity and Hydrogen Bonding,20,0.20867480468902389
+Full,2,Ring Structure,1,0.006802773230903947
+Full,2,Ring Structure,2,0.01939550514724675
+Full,2,Ring Structure,3,0.011265944877622003
+Full,2,Ring Structure,4,0.016355327496134553
+Full,2,Ring Structure,5,0.012319994262229628
+Full,2,Ring Structure,6,0.012802526432118544
+Full,2,Ring Structure,7,0.00769101411731965
+Full,2,Ring Structure,8,0.008993838693359235
+Full,2,Ring Structure,9,0.013620943477907321
+Full,2,Ring Structure,10,0.01505975412213667
+Full,2,Ring Structure,11,0.01076691325080259
+Full,2,Ring Structure,12,0.006536457276762997
+Full,2,Ring Structure,13,0.012573097327953642
+Full,2,Ring Structure,14,0.005739577285059472
+Full,2,Ring Structure,15,0.011088905718695141
+Full,2,Ring Structure,16,0.009009636823994471
+Full,2,Ring Structure,17,0.007502375580232812
+Full,2,Ring Structure,18,0.011284601030796537
+Full,2,Ring Structure,19,0.015028029802284681
+Full,2,Ring Structure,20,0.009604009460733254
+Full,2,Topology and Complexity,1,0.26511188349967396
+Full,2,Topology and Complexity,2,0.29442515836710204
+Full,2,Topology and Complexity,3,0.27661177869163533
+Full,2,Topology and Complexity,4,0.26571011539129175
+Full,2,Topology and Complexity,5,0.28378031767183676
+Full,2,Topology and Complexity,6,0.25914885758626705
+Full,2,Topology and Complexity,7,0.2972786337790312
+Full,2,Topology and Complexity,8,0.26305836851813735
+Full,2,Topology and Complexity,9,0.2825497439446829
+Full,2,Topology and Complexity,10,0.2784454124307225
+Full,2,Topology and Complexity,11,0.2779290226601552
+Full,2,Topology and Complexity,12,0.2579724620299533
+Full,2,Topology and Complexity,13,0.26018506996269664
+Full,2,Topology and Complexity,14,0.2709726516202695
+Full,2,Topology and Complexity,15,0.28504485098796173
+Full,2,Topology and Complexity,16,0.24745566068908897
+Full,2,Topology and Complexity,17,0.2855656390897192
+Full,2,Topology and Complexity,18,0.2797456806485763
+Full,2,Topology and Complexity,19,0.27076543428504984
+Full,2,Topology and Complexity,20,0.2731854927728572
+Full,2,Molecular Flexibility,1,0.045303349337014076
+Full,2,Molecular Flexibility,2,0.03343142814779698
+Full,2,Molecular Flexibility,3,0.051001992336338065
+Full,2,Molecular Flexibility,4,0.03675731480493094
+Full,2,Molecular Flexibility,5,0.05507618392479441
+Full,2,Molecular Flexibility,6,0.043531559221312355
+Full,2,Molecular Flexibility,7,0.049596007966900224
+Full,2,Molecular Flexibility,8,0.04853696125722351
+Full,2,Molecular Flexibility,9,0.04249805679510188
+Full,2,Molecular Flexibility,10,0.05792679215338814
+Full,2,Molecular Flexibility,11,0.0391785951685546
+Full,2,Molecular Flexibility,12,0.046398343780175155
+Full,2,Molecular Flexibility,13,0.05324796056245584
+Full,2,Molecular Flexibility,14,0.04482830167703833
+Full,2,Molecular Flexibility,15,0.04914908651738825
+Full,2,Molecular Flexibility,16,0.04827947654085207
+Full,2,Molecular Flexibility,17,0.04891587130081376
+Full,2,Molecular Flexibility,18,0.0489889033200277
+Full,2,Molecular Flexibility,19,0.043384960948544826
+Full,2,Molecular Flexibility,20,0.04858288839233693
+Reduced,2,Lipophilicity,1,1.9870494578664006
+Reduced,2,Lipophilicity,2,1.9806782738793656
+Reduced,2,Lipophilicity,3,1.9320226020300253
+Reduced,2,Lipophilicity,4,1.9395929714251916
+Reduced,2,Lipophilicity,5,2.0273806714191935
+Reduced,2,Lipophilicity,6,1.9651887437954434
+Reduced,2,Lipophilicity,7,1.9383931361080178
+Reduced,2,Lipophilicity,8,1.9403443990823281
+Reduced,2,Lipophilicity,9,1.8891544470365464
+Reduced,2,Lipophilicity,10,1.891696573356445
+Reduced,2,Lipophilicity,11,1.9522858117548583
+Reduced,2,Lipophilicity,12,1.9347966677728472
+Reduced,2,Lipophilicity,13,1.985978469659067
+Reduced,2,Lipophilicity,14,1.9395175646288538
+Reduced,2,Lipophilicity,15,1.9075853631954707
+Reduced,2,Lipophilicity,16,1.9005024586361596
+Reduced,2,Lipophilicity,17,1.9347301208634713
+Reduced,2,Lipophilicity,18,1.976041558159897
+Reduced,2,Lipophilicity,19,1.9546225072485548
+Reduced,2,Lipophilicity,20,1.936254867348791
+Reduced,2,Molecular Size and Refractivity,1,0.327040680845067
+Reduced,2,Molecular Size and Refractivity,2,0.33178123436269846
+Reduced,2,Molecular Size and Refractivity,3,0.32693924233672034
+Reduced,2,Molecular Size and Refractivity,4,0.3041681089539916
+Reduced,2,Molecular Size and Refractivity,5,0.284116425025982
+Reduced,2,Molecular Size and Refractivity,6,0.32702999031294167
+Reduced,2,Molecular Size and Refractivity,7,0.35813461300903837
+Reduced,2,Molecular Size and Refractivity,8,0.28779647101463435
+Reduced,2,Molecular Size and Refractivity,9,0.3195763656163306
+Reduced,2,Molecular Size and Refractivity,10,0.2841880366248286
+Reduced,2,Molecular Size and Refractivity,11,0.32965946664922985
+Reduced,2,Molecular Size and Refractivity,12,0.3272538199512107
+Reduced,2,Molecular Size and Refractivity,13,0.35096740483724664
+Reduced,2,Molecular Size and Refractivity,14,0.3144197027755782
+Reduced,2,Molecular Size and Refractivity,15,0.28709568756158377
+Reduced,2,Molecular Size and Refractivity,16,0.3107361703283815
+Reduced,2,Molecular Size and Refractivity,17,0.3109958207584751
+Reduced,2,Molecular Size and Refractivity,18,0.2765770184005012
+Reduced,2,Molecular Size and Refractivity,19,0.3075848705145199
+Reduced,2,Molecular Size and Refractivity,20,0.31615789900067304
+Reduced,2,Polarity and Hydrogen Bonding,1,0.19607053622355863
+Reduced,2,Polarity and Hydrogen Bonding,2,0.16913773838531232
+Reduced,2,Polarity and Hydrogen Bonding,3,0.17888266978528233
+Reduced,2,Polarity and Hydrogen Bonding,4,0.16824952847180397
+Reduced,2,Polarity and Hydrogen Bonding,5,0.17798541654628353
+Reduced,2,Polarity and Hydrogen Bonding,6,0.16443848358440372
+Reduced,2,Polarity and Hydrogen Bonding,7,0.1899196567456094
+Reduced,2,Polarity and Hydrogen Bonding,8,0.20345011964286153
+Reduced,2,Polarity and Hydrogen Bonding,9,0.1721561648304306
+Reduced,2,Polarity and Hydrogen Bonding,10,0.17694266458917118
+Reduced,2,Polarity and Hydrogen Bonding,11,0.18994753609232395
+Reduced,2,Polarity and Hydrogen Bonding,12,0.18172985284983056
+Reduced,2,Polarity and Hydrogen Bonding,13,0.1991871129929601
+Reduced,2,Polarity and Hydrogen Bonding,14,0.1896982505970739
+Reduced,2,Polarity and Hydrogen Bonding,15,0.1843463343725915
+Reduced,2,Polarity and Hydrogen Bonding,16,0.1742714048494134
+Reduced,2,Polarity and Hydrogen Bonding,17,0.170683029966207
+Reduced,2,Polarity and Hydrogen Bonding,18,0.17326997645852416
+Reduced,2,Polarity and Hydrogen Bonding,19,0.1712714007560876
+Reduced,2,Polarity and Hydrogen Bonding,20,0.17759210938494974
+Reduced,2,Ring Structure,1,0.0
+Reduced,2,Ring Structure,2,0.0
+Reduced,2,Ring Structure,3,0.0
+Reduced,2,Ring Structure,4,0.0
+Reduced,2,Ring Structure,5,0.0
+Reduced,2,Ring Structure,6,0.0
+Reduced,2,Ring Structure,7,0.0
+Reduced,2,Ring Structure,8,0.0
+Reduced,2,Ring Structure,9,0.0
+Reduced,2,Ring Structure,10,0.0
+Reduced,2,Ring Structure,11,0.0
+Reduced,2,Ring Structure,12,0.0
+Reduced,2,Ring Structure,13,0.0
+Reduced,2,Ring Structure,14,0.0
+Reduced,2,Ring Structure,15,0.0
+Reduced,2,Ring Structure,16,0.0
+Reduced,2,Ring Structure,17,0.0
+Reduced,2,Ring Structure,18,0.0
+Reduced,2,Ring Structure,19,0.0
+Reduced,2,Ring Structure,20,0.0
+Reduced,2,Topology and Complexity,1,0.3847161658453031
+Reduced,2,Topology and Complexity,2,0.4233122107573595
+Reduced,2,Topology and Complexity,3,0.40004623406442086
+Reduced,2,Topology and Complexity,4,0.38389073122561346
+Reduced,2,Topology and Complexity,5,0.4163771227716022
+Reduced,2,Topology and Complexity,6,0.3871004337946602
+Reduced,2,Topology and Complexity,7,0.41967425028503924
+Reduced,2,Topology and Complexity,8,0.36750156622771546
+Reduced,2,Topology and Complexity,9,0.3960922834163185
+Reduced,2,Topology and Complexity,10,0.39538689715317843
+Reduced,2,Topology and Complexity,11,0.4008180851306238
+Reduced,2,Topology and Complexity,12,0.38755418891482285
+Reduced,2,Topology and Complexity,13,0.3882114936657475
+Reduced,2,Topology and Complexity,14,0.3928451502904651
+Reduced,2,Topology and Complexity,15,0.4077696380666118
+Reduced,2,Topology and Complexity,16,0.36941053243067135
+Reduced,2,Topology and Complexity,17,0.3935583100224196
+Reduced,2,Topology and Complexity,18,0.39476680372971273
+Reduced,2,Topology and Complexity,19,0.3906834165725741
+Reduced,2,Topology and Complexity,20,0.4079249431171692
+Reduced,2,Molecular Flexibility,1,0.0
+Reduced,2,Molecular Flexibility,2,0.0
+Reduced,2,Molecular Flexibility,3,0.0
+Reduced,2,Molecular Flexibility,4,0.0
+Reduced,2,Molecular Flexibility,5,0.0
+Reduced,2,Molecular Flexibility,6,0.0
+Reduced,2,Molecular Flexibility,7,0.0
+Reduced,2,Molecular Flexibility,8,0.0
+Reduced,2,Molecular Flexibility,9,0.0
+Reduced,2,Molecular Flexibility,10,0.0
+Reduced,2,Molecular Flexibility,11,0.0
+Reduced,2,Molecular Flexibility,12,0.0
+Reduced,2,Molecular Flexibility,13,0.0
+Reduced,2,Molecular Flexibility,14,0.0
+Reduced,2,Molecular Flexibility,15,0.0
+Reduced,2,Molecular Flexibility,16,0.0
+Reduced,2,Molecular Flexibility,17,0.0
+Reduced,2,Molecular Flexibility,18,0.0
+Reduced,2,Molecular Flexibility,19,0.0
+Reduced,2,Molecular Flexibility,20,0.0
+Full,3,Lipophilicity,1,1.3886668630059944
+Full,3,Lipophilicity,2,1.4326584486472793
+Full,3,Lipophilicity,3,1.3938021321054048
+Full,3,Lipophilicity,4,1.3622040104483197
+Full,3,Lipophilicity,5,1.3954508107368504
+Full,3,Lipophilicity,6,1.3819125571614639
+Full,3,Lipophilicity,7,1.3902589971011148
+Full,3,Lipophilicity,8,1.3706036687210732
+Full,3,Lipophilicity,9,1.423109201449794
+Full,3,Lipophilicity,10,1.3934537444223594
+Full,3,Lipophilicity,11,1.3857643535589719
+Full,3,Lipophilicity,12,1.460467756837374
+Full,3,Lipophilicity,13,1.4102371852865465
+Full,3,Lipophilicity,14,1.4138449952546348
+Full,3,Lipophilicity,15,1.3501750986673815
+Full,3,Lipophilicity,16,1.3197329121289916
+Full,3,Lipophilicity,17,1.4036633222845212
+Full,3,Lipophilicity,18,1.4283433157455003
+Full,3,Lipophilicity,19,1.3783103307310052
+Full,3,Lipophilicity,20,1.331088174622225
+Full,3,Molecular Size and Refractivity,1,0.16870400432895427
+Full,3,Molecular Size and Refractivity,2,0.13298438738349017
+Full,3,Molecular Size and Refractivity,3,0.12901405301026614
+Full,3,Molecular Size and Refractivity,4,0.14009818668462826
+Full,3,Molecular Size and Refractivity,5,0.16695879101008737
+Full,3,Molecular Size and Refractivity,6,0.16246331059266028
+Full,3,Molecular Size and Refractivity,7,0.155694849363194
+Full,3,Molecular Size and Refractivity,8,0.16528072198633348
+Full,3,Molecular Size and Refractivity,9,0.14366603603588013
+Full,3,Molecular Size and Refractivity,10,0.13667544801115894
+Full,3,Molecular Size and Refractivity,11,0.15546457325004082
+Full,3,Molecular Size and Refractivity,12,0.1508120359352354
+Full,3,Molecular Size and Refractivity,13,0.13963108466756613
+Full,3,Molecular Size and Refractivity,14,0.17286538349385694
+Full,3,Molecular Size and Refractivity,15,0.16121552005641426
+Full,3,Molecular Size and Refractivity,16,0.1512320498261992
+Full,3,Molecular Size and Refractivity,17,0.15335475462871417
+Full,3,Molecular Size and Refractivity,18,0.12945356247290718
+Full,3,Molecular Size and Refractivity,19,0.14490982094441218
+Full,3,Molecular Size and Refractivity,20,0.143249508445205
+Full,3,Polarity and Hydrogen Bonding,1,0.1644038290274994
+Full,3,Polarity and Hydrogen Bonding,2,0.1611668134851576
+Full,3,Polarity and Hydrogen Bonding,3,0.14683489667762117
+Full,3,Polarity and Hydrogen Bonding,4,0.16347679742867482
+Full,3,Polarity and Hydrogen Bonding,5,0.1755406751047317
+Full,3,Polarity and Hydrogen Bonding,6,0.1803587968366427
+Full,3,Polarity and Hydrogen Bonding,7,0.1484929465782483
+Full,3,Polarity and Hydrogen Bonding,8,0.15536693339977492
+Full,3,Polarity and Hydrogen Bonding,9,0.17187060123176234
+Full,3,Polarity and Hydrogen Bonding,10,0.18257105403599527
+Full,3,Polarity and Hydrogen Bonding,11,0.1758369129680799
+Full,3,Polarity and Hydrogen Bonding,12,0.1769038067400721
+Full,3,Polarity and Hydrogen Bonding,13,0.17895309850535357
+Full,3,Polarity and Hydrogen Bonding,14,0.1615253555774221
+Full,3,Polarity and Hydrogen Bonding,15,0.16860045707568605
+Full,3,Polarity and Hydrogen Bonding,16,0.17692941445787502
+Full,3,Polarity and Hydrogen Bonding,17,0.17577019444613096
+Full,3,Polarity and Hydrogen Bonding,18,0.1715747794941418
+Full,3,Polarity and Hydrogen Bonding,19,0.18562753502558826
+Full,3,Polarity and Hydrogen Bonding,20,0.16361153334192924
+Full,3,Ring Structure,1,-0.00451183010734213
+Full,3,Ring Structure,2,-0.0033600154920871983
+Full,3,Ring Structure,3,-0.006939614850805187
+Full,3,Ring Structure,4,-0.005092326769516653
+Full,3,Ring Structure,5,0.004600650944353912
+Full,3,Ring Structure,6,-0.011203919942725626
+Full,3,Ring Structure,7,-0.004001944640338095
+Full,3,Ring Structure,8,-0.004552629197956959
+Full,3,Ring Structure,9,-0.008078664801593138
+Full,3,Ring Structure,10,-0.0014217006322454484
+Full,3,Ring Structure,11,-0.006900388654629275
+Full,3,Ring Structure,12,0.0033252720335881225
+Full,3,Ring Structure,13,-0.010558092031329958
+Full,3,Ring Structure,14,-0.011553230792900271
+Full,3,Ring Structure,15,-0.014330889745318931
+Full,3,Ring Structure,16,-0.006081104653726799
+Full,3,Ring Structure,17,-0.004665070078217148
+Full,3,Ring Structure,18,-0.0068771791079236255
+Full,3,Ring Structure,19,0.0023585178001879203
+Full,3,Ring Structure,20,-0.00447602601547481
+Full,3,Topology and Complexity,1,0.1980720379887395
+Full,3,Topology and Complexity,2,0.1848639136971555
+Full,3,Topology and Complexity,3,0.20155877191523608
+Full,3,Topology and Complexity,4,0.2237194703813279
+Full,3,Topology and Complexity,5,0.20351010991372642
+Full,3,Topology and Complexity,6,0.20809453491951868
+Full,3,Topology and Complexity,7,0.2025803343261614
+Full,3,Topology and Complexity,8,0.2031311820531081
+Full,3,Topology and Complexity,9,0.2113870426149791
+Full,3,Topology and Complexity,10,0.207218541894586
+Full,3,Topology and Complexity,11,0.20826386015262832
+Full,3,Topology and Complexity,12,0.22801076129119746
+Full,3,Topology and Complexity,13,0.2073037639932842
+Full,3,Topology and Complexity,14,0.20514932858432755
+Full,3,Topology and Complexity,15,0.1989291833409561
+Full,3,Topology and Complexity,16,0.20338076311101227
+Full,3,Topology and Complexity,17,0.21758982255337211
+Full,3,Topology and Complexity,18,0.2233423197222173
+Full,3,Topology and Complexity,19,0.19690036758254936
+Full,3,Topology and Complexity,20,0.1974960037807254
+Full,3,Molecular Flexibility,1,0.025986190341070747
+Full,3,Molecular Flexibility,2,0.023592144967371498
+Full,3,Molecular Flexibility,3,0.02824600608631389
+Full,3,Molecular Flexibility,4,0.029341883566999627
+Full,3,Molecular Flexibility,5,0.028846282620811348
+Full,3,Molecular Flexibility,6,0.03412314037889819
+Full,3,Molecular Flexibility,7,0.010532124714887514
+Full,3,Molecular Flexibility,8,0.03482453128701901
+Full,3,Molecular Flexibility,9,0.02915754840807394
+Full,3,Molecular Flexibility,10,0.03241719876834814
+Full,3,Molecular Flexibility,11,0.028864802688907787
+Full,3,Molecular Flexibility,12,0.02407997724849409
+Full,3,Molecular Flexibility,13,0.032358907148075655
+Full,3,Molecular Flexibility,14,0.02641445638451989
+Full,3,Molecular Flexibility,15,0.023188606782107657
+Full,3,Molecular Flexibility,16,0.03017992907669198
+Full,3,Molecular Flexibility,17,0.024527256316335677
+Full,3,Molecular Flexibility,18,0.02279582559726645
+Full,3,Molecular Flexibility,19,0.02594191070532248
+Full,3,Molecular Flexibility,20,0.02685443368415852
+Reduced,3,Lipophilicity,1,1.4112136777109534
+Reduced,3,Lipophilicity,2,1.4452567736704667
+Reduced,3,Lipophilicity,3,1.4055673439154066
+Reduced,3,Lipophilicity,4,1.3790921702070047
+Reduced,3,Lipophilicity,5,1.4068511195249498
+Reduced,3,Lipophilicity,6,1.3991380378787721
+Reduced,3,Lipophilicity,7,1.4039540312581897
+Reduced,3,Lipophilicity,8,1.3917389113384735
+Reduced,3,Lipophilicity,9,1.4408739316130192
+Reduced,3,Lipophilicity,10,1.3966291761646275
+Reduced,3,Lipophilicity,11,1.4064082606105848
+Reduced,3,Lipophilicity,12,1.477888133134923
+Reduced,3,Lipophilicity,13,1.4226787139027388
+Reduced,3,Lipophilicity,14,1.426494825448801
+Reduced,3,Lipophilicity,15,1.3646619502282287
+Reduced,3,Lipophilicity,16,1.326583278811149
+Reduced,3,Lipophilicity,17,1.4248636837049522
+Reduced,3,Lipophilicity,18,1.4379600185192396
+Reduced,3,Lipophilicity,19,1.391016608950464
+Reduced,3,Lipophilicity,20,1.3480802108604883
+Reduced,3,Molecular Size and Refractivity,1,0.2279876894085917
+Reduced,3,Molecular Size and Refractivity,2,0.19740112756754202
+Reduced,3,Molecular Size and Refractivity,3,0.18333363273002456
+Reduced,3,Molecular Size and Refractivity,4,0.19840669179017367
+Reduced,3,Molecular Size and Refractivity,5,0.23619400674611457
+Reduced,3,Molecular Size and Refractivity,6,0.23939562364708067
+Reduced,3,Molecular Size and Refractivity,7,0.1955427784684236
+Reduced,3,Molecular Size and Refractivity,8,0.2377602179359215
+Reduced,3,Molecular Size and Refractivity,9,0.18908159086881504
+Reduced,3,Molecular Size and Refractivity,10,0.20476830042448668
+Reduced,3,Molecular Size and Refractivity,11,0.2117463304113718
+Reduced,3,Molecular Size and Refractivity,12,0.20416584264135618
+Reduced,3,Molecular Size and Refractivity,13,0.21004545510191663
+Reduced,3,Molecular Size and Refractivity,14,0.23856658844401624
+Reduced,3,Molecular Size and Refractivity,15,0.22123336372988645
+Reduced,3,Molecular Size and Refractivity,16,0.2099726824564465
+Reduced,3,Molecular Size and Refractivity,17,0.20438355912762374
+Reduced,3,Molecular Size and Refractivity,18,0.18315261726927012
+Reduced,3,Molecular Size and Refractivity,19,0.20615152707014128
+Reduced,3,Molecular Size and Refractivity,20,0.19214316065112724
+Reduced,3,Polarity and Hydrogen Bonding,1,0.11262220735555672
+Reduced,3,Polarity and Hydrogen Bonding,2,0.11196950456671106
+Reduced,3,Polarity and Hydrogen Bonding,3,0.09003571195544269
+Reduced,3,Polarity and Hydrogen Bonding,4,0.11109053869370222
+Reduced,3,Polarity and Hydrogen Bonding,5,0.12183808387878581
+Reduced,3,Polarity and Hydrogen Bonding,6,0.12080345220365163
+Reduced,3,Polarity and Hydrogen Bonding,7,0.09252201258033144
+Reduced,3,Polarity and Hydrogen Bonding,8,0.12062733783908852
+Reduced,3,Polarity and Hydrogen Bonding,9,0.12096070121978175
+Reduced,3,Polarity and Hydrogen Bonding,10,0.12243381573338352
+Reduced,3,Polarity and Hydrogen Bonding,11,0.11800600789701532
+Reduced,3,Polarity and Hydrogen Bonding,12,0.11854588929690135
+Reduced,3,Polarity and Hydrogen Bonding,13,0.12931134304939773
+Reduced,3,Polarity and Hydrogen Bonding,14,0.1090488640631837
+Reduced,3,Polarity and Hydrogen Bonding,15,0.10798564611469885
+Reduced,3,Polarity and Hydrogen Bonding,16,0.10616677908155991
+Reduced,3,Polarity and Hydrogen Bonding,17,0.13097243609248976
+Reduced,3,Polarity and Hydrogen Bonding,18,0.12790924648433388
+Reduced,3,Polarity and Hydrogen Bonding,19,0.12319744542923283
+Reduced,3,Polarity and Hydrogen Bonding,20,0.10253224503471214
+Reduced,3,Ring Structure,1,0.0
+Reduced,3,Ring Structure,2,0.0
+Reduced,3,Ring Structure,3,0.0
+Reduced,3,Ring Structure,4,0.0
+Reduced,3,Ring Structure,5,0.0
+Reduced,3,Ring Structure,6,0.0
+Reduced,3,Ring Structure,7,0.0
+Reduced,3,Ring Structure,8,0.0
+Reduced,3,Ring Structure,9,0.0
+Reduced,3,Ring Structure,10,0.0
+Reduced,3,Ring Structure,11,0.0
+Reduced,3,Ring Structure,12,0.0
+Reduced,3,Ring Structure,13,0.0
+Reduced,3,Ring Structure,14,0.0
+Reduced,3,Ring Structure,15,0.0
+Reduced,3,Ring Structure,16,0.0
+Reduced,3,Ring Structure,17,0.0
+Reduced,3,Ring Structure,18,0.0
+Reduced,3,Ring Structure,19,0.0
+Reduced,3,Ring Structure,20,0.0
+Reduced,3,Topology and Complexity,1,0.33850417233250707
+Reduced,3,Topology and Complexity,2,0.31252173460375365
+Reduced,3,Topology and Complexity,3,0.35093568633474237
+Reduced,3,Topology and Complexity,4,0.34018679546652963
+Reduced,3,Topology and Complexity,5,0.3338655303753033
+Reduced,3,Topology and Complexity,6,0.34635657485155424
+Reduced,3,Topology and Complexity,7,0.3372899659616144
+Reduced,3,Topology and Complexity,8,0.3336680748707781
+Reduced,3,Topology and Complexity,9,0.34202453084249584
+Reduced,3,Topology and Complexity,10,0.3396371984548068
+Reduced,3,Topology and Complexity,11,0.34619302327943946
+Reduced,3,Topology and Complexity,12,0.3688514058001269
+Reduced,3,Topology and Complexity,13,0.32217943686278017
+Reduced,3,Topology and Complexity,14,0.3457424408629788
+Reduced,3,Topology and Complexity,15,0.3230984142980384
+Reduced,3,Topology and Complexity,16,0.3160413317106896
+Reduced,3,Topology and Complexity,17,0.33216112167252265
+Reduced,3,Topology and Complexity,18,0.3609992667707971
+Reduced,3,Topology and Complexity,19,0.31839237544440624
+Reduced,3,Topology and Complexity,20,0.3132780736446934
+Reduced,3,Molecular Flexibility,1,0.0
+Reduced,3,Molecular Flexibility,2,0.0
+Reduced,3,Molecular Flexibility,3,0.0
+Reduced,3,Molecular Flexibility,4,0.0
+Reduced,3,Molecular Flexibility,5,0.0
+Reduced,3,Molecular Flexibility,6,0.0
+Reduced,3,Molecular Flexibility,7,0.0
+Reduced,3,Molecular Flexibility,8,0.0
+Reduced,3,Molecular Flexibility,9,0.0
+Reduced,3,Molecular Flexibility,10,0.0
+Reduced,3,Molecular Flexibility,11,0.0
+Reduced,3,Molecular Flexibility,12,0.0
+Reduced,3,Molecular Flexibility,13,0.0
+Reduced,3,Molecular Flexibility,14,0.0
+Reduced,3,Molecular Flexibility,15,0.0
+Reduced,3,Molecular Flexibility,16,0.0
+Reduced,3,Molecular Flexibility,17,0.0
+Reduced,3,Molecular Flexibility,18,0.0
+Reduced,3,Molecular Flexibility,19,0.0
+Reduced,3,Molecular Flexibility,20,0.0
+Full,4,Lipophilicity,1,1.3792818316961903
+Full,4,Lipophilicity,2,1.3867560549386098
+Full,4,Lipophilicity,3,1.4042725034562142
+Full,4,Lipophilicity,4,1.396211793570362
+Full,4,Lipophilicity,5,1.397270061486374
+Full,4,Lipophilicity,6,1.3693137298927165
+Full,4,Lipophilicity,7,1.3945974522686453
+Full,4,Lipophilicity,8,1.326076640208004
+Full,4,Lipophilicity,9,1.3745798421381266
+Full,4,Lipophilicity,10,1.3583120995458198
+Full,4,Lipophilicity,11,1.3875338595548636
+Full,4,Lipophilicity,12,1.4054228436600589
+Full,4,Lipophilicity,13,1.3646917986307616
+Full,4,Lipophilicity,14,1.3623149920412048
+Full,4,Lipophilicity,15,1.3334408647098828
+Full,4,Lipophilicity,16,1.3347433371113535
+Full,4,Lipophilicity,17,1.3549962151283212
+Full,4,Lipophilicity,18,1.3762208052249023
+Full,4,Lipophilicity,19,1.310643554719678
+Full,4,Lipophilicity,20,1.3713069404525884
+Full,4,Molecular Size and Refractivity,1,0.23132885223357702
+Full,4,Molecular Size and Refractivity,2,0.1953705257432985
+Full,4,Molecular Size and Refractivity,3,0.24462477880307465
+Full,4,Molecular Size and Refractivity,4,0.22264621160409837
+Full,4,Molecular Size and Refractivity,5,0.2517925327784365
+Full,4,Molecular Size and Refractivity,6,0.24385477348636675
+Full,4,Molecular Size and Refractivity,7,0.22417280062344647
+Full,4,Molecular Size and Refractivity,8,0.2408222422819608
+Full,4,Molecular Size and Refractivity,9,0.25822331065692095
+Full,4,Molecular Size and Refractivity,10,0.26892374945837094
+Full,4,Molecular Size and Refractivity,11,0.23613566681076503
+Full,4,Molecular Size and Refractivity,12,0.21768898366132805
+Full,4,Molecular Size and Refractivity,13,0.24538581662124548
+Full,4,Molecular Size and Refractivity,14,0.23530096080754515
+Full,4,Molecular Size and Refractivity,15,0.2557589521130885
+Full,4,Molecular Size and Refractivity,16,0.23699795474568397
+Full,4,Molecular Size and Refractivity,17,0.2019949302904036
+Full,4,Molecular Size and Refractivity,18,0.23871317718549
+Full,4,Molecular Size and Refractivity,19,0.23843835691712334
+Full,4,Molecular Size and Refractivity,20,0.24314764531448607
+Full,4,Polarity and Hydrogen Bonding,1,0.16488636052990868
+Full,4,Polarity and Hydrogen Bonding,2,0.13628086730689337
+Full,4,Polarity and Hydrogen Bonding,3,0.15862525176386022
+Full,4,Polarity and Hydrogen Bonding,4,0.14050202255201705
+Full,4,Polarity and Hydrogen Bonding,5,0.15483764604792238
+Full,4,Polarity and Hydrogen Bonding,6,0.15104604369463548
+Full,4,Polarity and Hydrogen Bonding,7,0.14323402352670445
+Full,4,Polarity and Hydrogen Bonding,8,0.14526047191591518
+Full,4,Polarity and Hydrogen Bonding,9,0.16349968512818602
+Full,4,Polarity and Hydrogen Bonding,10,0.1613950947576943
+Full,4,Polarity and Hydrogen Bonding,11,0.1455420532924856
+Full,4,Polarity and Hydrogen Bonding,12,0.17157586661420954
+Full,4,Polarity and Hydrogen Bonding,13,0.14413569757038225
+Full,4,Polarity and Hydrogen Bonding,14,0.15918607022093512
+Full,4,Polarity and Hydrogen Bonding,15,0.15278465181060064
+Full,4,Polarity and Hydrogen Bonding,16,0.15732018423218141
+Full,4,Polarity and Hydrogen Bonding,17,0.171154577394667
+Full,4,Polarity and Hydrogen Bonding,18,0.16920210327237184
+Full,4,Polarity and Hydrogen Bonding,19,0.15052394959530768
+Full,4,Polarity and Hydrogen Bonding,20,0.14588106061473072
+Full,4,Ring Structure,1,0.0018682171376007695
+Full,4,Ring Structure,2,-0.0027620073468292983
+Full,4,Ring Structure,3,0.0016850251844240383
+Full,4,Ring Structure,4,0.0013446818906344138
+Full,4,Ring Structure,5,-0.00407137647368172
+Full,4,Ring Structure,6,-0.0026444314004221425
+Full,4,Ring Structure,7,0.003632159274813418
+Full,4,Ring Structure,8,0.0025308416420293245
+Full,4,Ring Structure,9,0.004687752430783343
+Full,4,Ring Structure,10,0.0018328575062469543
+Full,4,Ring Structure,11,-0.002381377994309819
+Full,4,Ring Structure,12,0.00027061146730522623
+Full,4,Ring Structure,13,-0.00107226519982917
+Full,4,Ring Structure,14,0.0004773175358927517
+Full,4,Ring Structure,15,0.0011334433096543695
+Full,4,Ring Structure,16,-0.00727984880920185
+Full,4,Ring Structure,17,-0.0036867787583949596
+Full,4,Ring Structure,18,-0.0007480447197043549
+Full,4,Ring Structure,19,-0.002673563708841975
+Full,4,Ring Structure,20,0.0014283209749921255
+Full,4,Topology and Complexity,1,0.2919745461709975
+Full,4,Topology and Complexity,2,0.2734356913042657
+Full,4,Topology and Complexity,3,0.2887083243892341
+Full,4,Topology and Complexity,4,0.2915381618419648
+Full,4,Topology and Complexity,5,0.30081824849559125
+Full,4,Topology and Complexity,6,0.28362509593568697
+Full,4,Topology and Complexity,7,0.2599569988232704
+Full,4,Topology and Complexity,8,0.2738255171425956
+Full,4,Topology and Complexity,9,0.26811292219064087
+Full,4,Topology and Complexity,10,0.28812152929983337
+Full,4,Topology and Complexity,11,0.28295078641893
+Full,4,Topology and Complexity,12,0.290565918344738
+Full,4,Topology and Complexity,13,0.27553385289290766
+Full,4,Topology and Complexity,14,0.2979151384375833
+Full,4,Topology and Complexity,15,0.27041524042260323
+Full,4,Topology and Complexity,16,0.2800070603972773
+Full,4,Topology and Complexity,17,0.3041892756764093
+Full,4,Topology and Complexity,18,0.2795868903098824
+Full,4,Topology and Complexity,19,0.2875967062952134
+Full,4,Topology and Complexity,20,0.27650988254227893
+Full,4,Molecular Flexibility,1,0.02808341040662876
+Full,4,Molecular Flexibility,2,0.02748329278377004
+Full,4,Molecular Flexibility,3,0.022389748076617755
+Full,4,Molecular Flexibility,4,0.022828214950627812
+Full,4,Molecular Flexibility,5,0.02857322542805263
+Full,4,Molecular Flexibility,6,0.026411631267602154
+Full,4,Molecular Flexibility,7,0.03041079271788827
+Full,4,Molecular Flexibility,8,0.021420815606780552
+Full,4,Molecular Flexibility,9,0.023125692847865587
+Full,4,Molecular Flexibility,10,0.028745898256059776
+Full,4,Molecular Flexibility,11,0.015397625538104753
+Full,4,Molecular Flexibility,12,0.024771327154269773
+Full,4,Molecular Flexibility,13,0.027974619317357785
+Full,4,Molecular Flexibility,14,0.025134643957141378
+Full,4,Molecular Flexibility,15,0.01996839490008684
+Full,4,Molecular Flexibility,16,0.021618569092139994
+Full,4,Molecular Flexibility,17,0.022198743979945146
+Full,4,Molecular Flexibility,18,0.015360427800645615
+Full,4,Molecular Flexibility,19,0.036771734126899824
+Full,4,Molecular Flexibility,20,0.03682999893647221
+Reduced,4,Lipophilicity,1,1.3762462377388704
+Reduced,4,Lipophilicity,2,1.3944267083756774
+Reduced,4,Lipophilicity,3,1.4215780137445813
+Reduced,4,Lipophilicity,4,1.407207717180671
+Reduced,4,Lipophilicity,5,1.3890924821498132
+Reduced,4,Lipophilicity,6,1.377459432247516
+Reduced,4,Lipophilicity,7,1.4024786579454687
+Reduced,4,Lipophilicity,8,1.340101783250339
+Reduced,4,Lipophilicity,9,1.3724337354422462
+Reduced,4,Lipophilicity,10,1.3803349292700258
+Reduced,4,Lipophilicity,11,1.3941237737090195
+Reduced,4,Lipophilicity,12,1.4083007568858785
+Reduced,4,Lipophilicity,13,1.364640991485202
+Reduced,4,Lipophilicity,14,1.3807316143283659
+Reduced,4,Lipophilicity,15,1.3405973428439357
+Reduced,4,Lipophilicity,16,1.326747298424145
+Reduced,4,Lipophilicity,17,1.3653589685870982
+Reduced,4,Lipophilicity,18,1.3861140435650685
+Reduced,4,Lipophilicity,19,1.3067854020150782
+Reduced,4,Lipophilicity,20,1.368804025928969
+Reduced,4,Molecular Size and Refractivity,1,0.2768399974556752
+Reduced,4,Molecular Size and Refractivity,2,0.24832886658500675
+Reduced,4,Molecular Size and Refractivity,3,0.2987730069062293
+Reduced,4,Molecular Size and Refractivity,4,0.26452261694835766
+Reduced,4,Molecular Size and Refractivity,5,0.3094612243256458
+Reduced,4,Molecular Size and Refractivity,6,0.3143323694510449
+Reduced,4,Molecular Size and Refractivity,7,0.25724887511798
+Reduced,4,Molecular Size and Refractivity,8,0.2825020123333044
+Reduced,4,Molecular Size and Refractivity,9,0.31289520194618126
+Reduced,4,Molecular Size and Refractivity,10,0.3238877849059323
+Reduced,4,Molecular Size and Refractivity,11,0.2744174601741838
+Reduced,4,Molecular Size and Refractivity,12,0.2671422488175492
+Reduced,4,Molecular Size and Refractivity,13,0.30905902384471196
+Reduced,4,Molecular Size and Refractivity,14,0.27723092286016415
+Reduced,4,Molecular Size and Refractivity,15,0.28686393702991175
+Reduced,4,Molecular Size and Refractivity,16,0.29045593572124906
+Reduced,4,Molecular Size and Refractivity,17,0.26212088342719597
+Reduced,4,Molecular Size and Refractivity,18,0.2744439962587848
+Reduced,4,Molecular Size and Refractivity,19,0.28853179752292135
+Reduced,4,Molecular Size and Refractivity,20,0.2807863175491976
+Reduced,4,Polarity and Hydrogen Bonding,1,0.09132512451733787
+Reduced,4,Polarity and Hydrogen Bonding,2,0.10277656365194088
+Reduced,4,Polarity and Hydrogen Bonding,3,0.09465035441973901
+Reduced,4,Polarity and Hydrogen Bonding,4,0.09718507122408249
+Reduced,4,Polarity and Hydrogen Bonding,5,0.09306718188925389
+Reduced,4,Polarity and Hydrogen Bonding,6,0.10681665378010163
+Reduced,4,Polarity and Hydrogen Bonding,7,0.09347367661210604
+Reduced,4,Polarity and Hydrogen Bonding,8,0.10308477675526895
+Reduced,4,Polarity and Hydrogen Bonding,9,0.10721179114515023
+Reduced,4,Polarity and Hydrogen Bonding,10,0.09966256450958078
+Reduced,4,Polarity and Hydrogen Bonding,11,0.09414218001724572
+Reduced,4,Polarity and Hydrogen Bonding,12,0.10736345808528824
+Reduced,4,Polarity and Hydrogen Bonding,13,0.11390002381563313
+Reduced,4,Polarity and Hydrogen Bonding,14,0.10672547620478179
+Reduced,4,Polarity and Hydrogen Bonding,15,0.0971966951740375
+Reduced,4,Polarity and Hydrogen Bonding,16,0.09955571564657073
+Reduced,4,Polarity and Hydrogen Bonding,17,0.1219791620674513
+Reduced,4,Polarity and Hydrogen Bonding,18,0.12006247387380187
+Reduced,4,Polarity and Hydrogen Bonding,19,0.09478181726961221
+Reduced,4,Polarity and Hydrogen Bonding,20,0.08999521500654173
+Reduced,4,Ring Structure,1,0.0035314282906324657
+Reduced,4,Ring Structure,2,0.0018372440863170247
+Reduced,4,Ring Structure,3,0.002978487363427096
+Reduced,4,Ring Structure,4,0.002171656250679943
+Reduced,4,Ring Structure,5,0.0018538548977671265
+Reduced,4,Ring Structure,6,0.0011023060815897878
+Reduced,4,Ring Structure,7,0.004784601038452463
+Reduced,4,Ring Structure,8,0.0011045222465153604
+Reduced,4,Ring Structure,9,0.0014115280347497539
+Reduced,4,Ring Structure,10,0.0024286138837941174
+Reduced,4,Ring Structure,11,0.0032793753517685875
+Reduced,4,Ring Structure,12,0.001961842009981174
+Reduced,4,Ring Structure,13,0.001753738109184999
+Reduced,4,Ring Structure,14,0.0038426584794362117
+Reduced,4,Ring Structure,15,-0.0005828911061021014
+Reduced,4,Ring Structure,16,-0.0003090942417014464
+Reduced,4,Ring Structure,17,-0.0003439750988314394
+Reduced,4,Ring Structure,18,0.002131974058572572
+Reduced,4,Ring Structure,19,-0.004891932393172205
+Reduced,4,Ring Structure,20,0.0015542778048116546
+Reduced,4,Topology and Complexity,1,0.3800581769731888
+Reduced,4,Topology and Complexity,2,0.37215986728206896
+Reduced,4,Topology and Complexity,3,0.39565055587339115
+Reduced,4,Topology and Complexity,4,0.3918098115647384
+Reduced,4,Topology and Complexity,5,0.4021390250750321
+Reduced,4,Topology and Complexity,6,0.37778093562341675
+Reduced,4,Topology and Complexity,7,0.37762290004950816
+Reduced,4,Topology and Complexity,8,0.37184092056519846
+Reduced,4,Topology and Complexity,9,0.3718202647319453
+Reduced,4,Topology and Complexity,10,0.40252594984873125
+Reduced,4,Topology and Complexity,11,0.38718484528883046
+Reduced,4,Topology and Complexity,12,0.3933359285893445
+Reduced,4,Topology and Complexity,13,0.37869402619009107
+Reduced,4,Topology and Complexity,14,0.39790353035804515
+Reduced,4,Topology and Complexity,15,0.37336835767451726
+Reduced,4,Topology and Complexity,16,0.37225807308833314
+Reduced,4,Topology and Complexity,17,0.37435741595846195
+Reduced,4,Topology and Complexity,18,0.38025272371985497
+Reduced,4,Topology and Complexity,19,0.39146048784138276
+Reduced,4,Topology and Complexity,20,0.3756531125310061
+Reduced,4,Molecular Flexibility,1,0.0
+Reduced,4,Molecular Flexibility,2,0.0
+Reduced,4,Molecular Flexibility,3,0.0
+Reduced,4,Molecular Flexibility,4,0.0
+Reduced,4,Molecular Flexibility,5,0.0
+Reduced,4,Molecular Flexibility,6,0.0
+Reduced,4,Molecular Flexibility,7,0.0
+Reduced,4,Molecular Flexibility,8,0.0
+Reduced,4,Molecular Flexibility,9,0.0
+Reduced,4,Molecular Flexibility,10,0.0
+Reduced,4,Molecular Flexibility,11,0.0
+Reduced,4,Molecular Flexibility,12,0.0
+Reduced,4,Molecular Flexibility,13,0.0
+Reduced,4,Molecular Flexibility,14,0.0
+Reduced,4,Molecular Flexibility,15,0.0
+Reduced,4,Molecular Flexibility,16,0.0
+Reduced,4,Molecular Flexibility,17,0.0
+Reduced,4,Molecular Flexibility,18,0.0
+Reduced,4,Molecular Flexibility,19,0.0
+Reduced,4,Molecular Flexibility,20,0.0
+Full,5,Lipophilicity,1,1.4460143131784413
+Full,5,Lipophilicity,2,1.5259225138457797
+Full,5,Lipophilicity,3,1.5319717785249432
+Full,5,Lipophilicity,4,1.547626207928825
+Full,5,Lipophilicity,5,1.4854032365165915
+Full,5,Lipophilicity,6,1.5077946273828302
+Full,5,Lipophilicity,7,1.5104538837176396
+Full,5,Lipophilicity,8,1.5438183031817827
+Full,5,Lipophilicity,9,1.5337645296005755
+Full,5,Lipophilicity,10,1.5313493322039138
+Full,5,Lipophilicity,11,1.5253538889012384
+Full,5,Lipophilicity,12,1.574097879783381
+Full,5,Lipophilicity,13,1.43129552238186
+Full,5,Lipophilicity,14,1.6083897625072785
+Full,5,Lipophilicity,15,1.5558051364419332
+Full,5,Lipophilicity,16,1.465097336992586
+Full,5,Lipophilicity,17,1.552832032780283
+Full,5,Lipophilicity,18,1.5082498236391815
+Full,5,Lipophilicity,19,1.5123760131667923
+Full,5,Lipophilicity,20,1.4635220378739588
+Full,5,Molecular Size and Refractivity,1,0.27356243083669507
+Full,5,Molecular Size and Refractivity,2,0.27381236201676384
+Full,5,Molecular Size and Refractivity,3,0.29205951464212565
+Full,5,Molecular Size and Refractivity,4,0.27876289406028554
+Full,5,Molecular Size and Refractivity,5,0.2777960785758462
+Full,5,Molecular Size and Refractivity,6,0.27552517404355203
+Full,5,Molecular Size and Refractivity,7,0.2649579121527854
+Full,5,Molecular Size and Refractivity,8,0.28635463699026786
+Full,5,Molecular Size and Refractivity,9,0.30342390202770897
+Full,5,Molecular Size and Refractivity,10,0.2739960384419986
+Full,5,Molecular Size and Refractivity,11,0.26300418537478065
+Full,5,Molecular Size and Refractivity,12,0.2689261747703249
+Full,5,Molecular Size and Refractivity,13,0.27493066585316295
+Full,5,Molecular Size and Refractivity,14,0.2903967162474097
+Full,5,Molecular Size and Refractivity,15,0.2837567438614361
+Full,5,Molecular Size and Refractivity,16,0.2917287833907847
+Full,5,Molecular Size and Refractivity,17,0.27347347944345346
+Full,5,Molecular Size and Refractivity,18,0.30402183880846745
+Full,5,Molecular Size and Refractivity,19,0.2574497293027811
+Full,5,Molecular Size and Refractivity,20,0.286897898802837
+Full,5,Polarity and Hydrogen Bonding,1,0.2241781474992024
+Full,5,Polarity and Hydrogen Bonding,2,0.22333485148443155
+Full,5,Polarity and Hydrogen Bonding,3,0.23243911092673986
+Full,5,Polarity and Hydrogen Bonding,4,0.20472188756776677
+Full,5,Polarity and Hydrogen Bonding,5,0.2231822008904032
+Full,5,Polarity and Hydrogen Bonding,6,0.22086420213042368
+Full,5,Polarity and Hydrogen Bonding,7,0.21435098543898046
+Full,5,Polarity and Hydrogen Bonding,8,0.23673869883211562
+Full,5,Polarity and Hydrogen Bonding,9,0.2560334518601852
+Full,5,Polarity and Hydrogen Bonding,10,0.22445927332758142
+Full,5,Polarity and Hydrogen Bonding,11,0.20174719694771426
+Full,5,Polarity and Hydrogen Bonding,12,0.2299579283154134
+Full,5,Polarity and Hydrogen Bonding,13,0.2368997809238076
+Full,5,Polarity and Hydrogen Bonding,14,0.23005176841161923
+Full,5,Polarity and Hydrogen Bonding,15,0.22357212093192214
+Full,5,Polarity and Hydrogen Bonding,16,0.2473018141650185
+Full,5,Polarity and Hydrogen Bonding,17,0.22538598451917502
+Full,5,Polarity and Hydrogen Bonding,18,0.22925841673337488
+Full,5,Polarity and Hydrogen Bonding,19,0.22393431107525896
+Full,5,Polarity and Hydrogen Bonding,20,0.245892256223889
+Full,5,Ring Structure,1,0.013466862711439154
+Full,5,Ring Structure,2,0.013478498378545423
+Full,5,Ring Structure,3,0.010627658394682493
+Full,5,Ring Structure,4,0.01592087141308296
+Full,5,Ring Structure,5,0.012070644930375352
+Full,5,Ring Structure,6,0.011905768520729776
+Full,5,Ring Structure,7,0.011098416002994993
+Full,5,Ring Structure,8,0.010780806988904823
+Full,5,Ring Structure,9,0.015309774337775917
+Full,5,Ring Structure,10,0.01457044323486989
+Full,5,Ring Structure,11,0.017799646639872435
+Full,5,Ring Structure,12,0.01633339402381173
+Full,5,Ring Structure,13,0.01225489868454277
+Full,5,Ring Structure,14,0.01748158267461175
+Full,5,Ring Structure,15,0.021562091984609566
+Full,5,Ring Structure,16,0.019453670997063854
+Full,5,Ring Structure,17,0.018792765808856027
+Full,5,Ring Structure,18,0.014976628272810988
+Full,5,Ring Structure,19,0.012757414152603008
+Full,5,Ring Structure,20,0.021261718011462927
+Full,5,Topology and Complexity,1,0.294717270916812
+Full,5,Topology and Complexity,2,0.2864467302226936
+Full,5,Topology and Complexity,3,0.30150231233158387
+Full,5,Topology and Complexity,4,0.30001229635342375
+Full,5,Topology and Complexity,5,0.31430203046961336
+Full,5,Topology and Complexity,6,0.29206380555762834
+Full,5,Topology and Complexity,7,0.2872793053827145
+Full,5,Topology and Complexity,8,0.2833203396024222
+Full,5,Topology and Complexity,9,0.30810606681715713
+Full,5,Topology and Complexity,10,0.29681327280823133
+Full,5,Topology and Complexity,11,0.31013811405851155
+Full,5,Topology and Complexity,12,0.29892554349900036
+Full,5,Topology and Complexity,13,0.2956620174609257
+Full,5,Topology and Complexity,14,0.3300932824118359
+Full,5,Topology and Complexity,15,0.31700437785118596
+Full,5,Topology and Complexity,16,0.275377058747887
+Full,5,Topology and Complexity,17,0.3119739255315006
+Full,5,Topology and Complexity,18,0.3030352785972008
+Full,5,Topology and Complexity,19,0.31959179928310055
+Full,5,Topology and Complexity,20,0.2872332072002495
+Full,5,Molecular Flexibility,1,0.03987218483507737
+Full,5,Molecular Flexibility,2,0.02929738392618053
+Full,5,Molecular Flexibility,3,0.0424024493554187
+Full,5,Molecular Flexibility,4,0.044620199425172924
+Full,5,Molecular Flexibility,5,0.04037941018760627
+Full,5,Molecular Flexibility,6,0.04338661729843141
+Full,5,Molecular Flexibility,7,0.025113800526306518
+Full,5,Molecular Flexibility,8,0.03557607245236638
+Full,5,Molecular Flexibility,9,0.039623173433412484
+Full,5,Molecular Flexibility,10,0.039259028922544514
+Full,5,Molecular Flexibility,11,0.04639553487785508
+Full,5,Molecular Flexibility,12,0.041515421630213156
+Full,5,Molecular Flexibility,13,0.04149749290461213
+Full,5,Molecular Flexibility,14,0.044593169565541935
+Full,5,Molecular Flexibility,15,0.041240790723592546
+Full,5,Molecular Flexibility,16,0.04263382150234385
+Full,5,Molecular Flexibility,17,0.04647504741436537
+Full,5,Molecular Flexibility,18,0.043937096560954014
+Full,5,Molecular Flexibility,19,0.04781635704382747
+Full,5,Molecular Flexibility,20,0.04162122077916908
+Reduced,5,Lipophilicity,1,1.4387416465364122
+Reduced,5,Lipophilicity,2,1.499456863176107
+Reduced,5,Lipophilicity,3,1.5205328572064039
+Reduced,5,Lipophilicity,4,1.5303316379366323
+Reduced,5,Lipophilicity,5,1.4767881406701298
+Reduced,5,Lipophilicity,6,1.4974540566552372
+Reduced,5,Lipophilicity,7,1.5049915431407284
+Reduced,5,Lipophilicity,8,1.5333994643778448
+Reduced,5,Lipophilicity,9,1.517279011198422
+Reduced,5,Lipophilicity,10,1.5304289874926176
+Reduced,5,Lipophilicity,11,1.5156011184247462
+Reduced,5,Lipophilicity,12,1.5606578307549794
+Reduced,5,Lipophilicity,13,1.4275639805331628
+Reduced,5,Lipophilicity,14,1.6143015052268899
+Reduced,5,Lipophilicity,15,1.5441988608439523
+Reduced,5,Lipophilicity,16,1.4569888265727071
+Reduced,5,Lipophilicity,17,1.5397171453497953
+Reduced,5,Lipophilicity,18,1.487801114820312
+Reduced,5,Lipophilicity,19,1.5000596389238203
+Reduced,5,Lipophilicity,20,1.4494709454201704
+Reduced,5,Molecular Size and Refractivity,1,0.3547321464604083
+Reduced,5,Molecular Size and Refractivity,2,0.34408360786034264
+Reduced,5,Molecular Size and Refractivity,3,0.3548433683711516
+Reduced,5,Molecular Size and Refractivity,4,0.3495916741388041
+Reduced,5,Molecular Size and Refractivity,5,0.35956667237858175
+Reduced,5,Molecular Size and Refractivity,6,0.3399524438422745
+Reduced,5,Molecular Size and Refractivity,7,0.32589877554514146
+Reduced,5,Molecular Size and Refractivity,8,0.35399021647305995
+Reduced,5,Molecular Size and Refractivity,9,0.3716589567043991
+Reduced,5,Molecular Size and Refractivity,10,0.34246137509499075
+Reduced,5,Molecular Size and Refractivity,11,0.33865592753486395
+Reduced,5,Molecular Size and Refractivity,12,0.3386268533798946
+Reduced,5,Molecular Size and Refractivity,13,0.35030826508644264
+Reduced,5,Molecular Size and Refractivity,14,0.358942744715274
+Reduced,5,Molecular Size and Refractivity,15,0.3421128048485913
+Reduced,5,Molecular Size and Refractivity,16,0.368713517101362
+Reduced,5,Molecular Size and Refractivity,17,0.3450817626309046
+Reduced,5,Molecular Size and Refractivity,18,0.37633795581119744
+Reduced,5,Molecular Size and Refractivity,19,0.3383876179350409
+Reduced,5,Molecular Size and Refractivity,20,0.3583384728881176
+Reduced,5,Polarity and Hydrogen Bonding,1,0.16969092560682797
+Reduced,5,Polarity and Hydrogen Bonding,2,0.18577009842122094
+Reduced,5,Polarity and Hydrogen Bonding,3,0.20022610183791345
+Reduced,5,Polarity and Hydrogen Bonding,4,0.16279220986326104
+Reduced,5,Polarity and Hydrogen Bonding,5,0.1781887430382092
+Reduced,5,Polarity and Hydrogen Bonding,6,0.18604529873229358
+Reduced,5,Polarity and Hydrogen Bonding,7,0.17302355863625185
+Reduced,5,Polarity and Hydrogen Bonding,8,0.17638820513175246
+Reduced,5,Polarity and Hydrogen Bonding,9,0.2031806563597911
+Reduced,5,Polarity and Hydrogen Bonding,10,0.1920233110218228
+Reduced,5,Polarity and Hydrogen Bonding,11,0.16454028233274576
+Reduced,5,Polarity and Hydrogen Bonding,12,0.17247854153348707
+Reduced,5,Polarity and Hydrogen Bonding,13,0.18765487700448302
+Reduced,5,Polarity and Hydrogen Bonding,14,0.17782206000222023
+Reduced,5,Polarity and Hydrogen Bonding,15,0.17297488538974792
+Reduced,5,Polarity and Hydrogen Bonding,16,0.20520272767283632
+Reduced,5,Polarity and Hydrogen Bonding,17,0.1832139028898936
+Reduced,5,Polarity and Hydrogen Bonding,18,0.16590626758277405
+Reduced,5,Polarity and Hydrogen Bonding,19,0.17539448773043298
+Reduced,5,Polarity and Hydrogen Bonding,20,0.19914495345178462
+Reduced,5,Ring Structure,1,0.0
+Reduced,5,Ring Structure,2,0.0
+Reduced,5,Ring Structure,3,0.0
+Reduced,5,Ring Structure,4,0.0
+Reduced,5,Ring Structure,5,0.0
+Reduced,5,Ring Structure,6,0.0
+Reduced,5,Ring Structure,7,0.0
+Reduced,5,Ring Structure,8,0.0
+Reduced,5,Ring Structure,9,0.0
+Reduced,5,Ring Structure,10,0.0
+Reduced,5,Ring Structure,11,0.0
+Reduced,5,Ring Structure,12,0.0
+Reduced,5,Ring Structure,13,0.0
+Reduced,5,Ring Structure,14,0.0
+Reduced,5,Ring Structure,15,0.0
+Reduced,5,Ring Structure,16,0.0
+Reduced,5,Ring Structure,17,0.0
+Reduced,5,Ring Structure,18,0.0
+Reduced,5,Ring Structure,19,0.0
+Reduced,5,Ring Structure,20,0.0
+Reduced,5,Topology and Complexity,1,0.3832823347297565
+Reduced,5,Topology and Complexity,2,0.3739235134970953
+Reduced,5,Topology and Complexity,3,0.38931349792038605
+Reduced,5,Topology and Complexity,4,0.39304818094071803
+Reduced,5,Topology and Complexity,5,0.4015533940894218
+Reduced,5,Topology and Complexity,6,0.3853986133260465
+Reduced,5,Topology and Complexity,7,0.36209645078472996
+Reduced,5,Topology and Complexity,8,0.3750707472434309
+Reduced,5,Topology and Complexity,9,0.4025297941110231
+Reduced,5,Topology and Complexity,10,0.37458373417407254
+Reduced,5,Topology and Complexity,11,0.3865546112911742
+Reduced,5,Topology and Complexity,12,0.3965773598184612
+Reduced,5,Topology and Complexity,13,0.3906164081945305
+Reduced,5,Topology and Complexity,14,0.4076199710856603
+Reduced,5,Topology and Complexity,15,0.40268692903700987
+Reduced,5,Topology and Complexity,16,0.36357484305770393
+Reduced,5,Topology and Complexity,17,0.3975951768046684
+Reduced,5,Topology and Complexity,18,0.39139074977958255
+Reduced,5,Topology and Complexity,19,0.396565052039906
+Reduced,5,Topology and Complexity,20,0.3923352735060388
+Reduced,5,Molecular Flexibility,1,0.0
+Reduced,5,Molecular Flexibility,2,0.0
+Reduced,5,Molecular Flexibility,3,0.0
+Reduced,5,Molecular Flexibility,4,0.0
+Reduced,5,Molecular Flexibility,5,0.0
+Reduced,5,Molecular Flexibility,6,0.0
+Reduced,5,Molecular Flexibility,7,0.0
+Reduced,5,Molecular Flexibility,8,0.0
+Reduced,5,Molecular Flexibility,9,0.0
+Reduced,5,Molecular Flexibility,10,0.0
+Reduced,5,Molecular Flexibility,11,0.0
+Reduced,5,Molecular Flexibility,12,0.0
+Reduced,5,Molecular Flexibility,13,0.0
+Reduced,5,Molecular Flexibility,14,0.0
+Reduced,5,Molecular Flexibility,15,0.0
+Reduced,5,Molecular Flexibility,16,0.0
+Reduced,5,Molecular Flexibility,17,0.0
+Reduced,5,Molecular Flexibility,18,0.0
+Reduced,5,Molecular Flexibility,19,0.0
+Reduced,5,Molecular Flexibility,20,0.0

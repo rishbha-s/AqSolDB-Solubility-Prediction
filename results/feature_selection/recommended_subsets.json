@@ -1,0 +1,38 @@
+{
+    "7": [
+        "MolWt",
+        "MolLogP",
+        "MolMR",
+        "NumHAcceptors",
+        "TPSA",
+        "LabuteASA",
+        "BalabanJ"
+    ],
+    "10": [
+        "MolWt",
+        "MolLogP",
+        "MolMR",
+        "HeavyAtomCount",
+        "NumHAcceptors",
+        "NumValenceElectrons",
+        "TPSA",
+        "LabuteASA",
+        "BalabanJ",
+        "BertzCT"
+    ],
+    "13": [
+        "MolWt",
+        "MolLogP",
+        "MolMR",
+        "HeavyAtomCount",
+        "NumHAcceptors",
+        "NumHDonors",
+        "NumHeteroatoms",
+        "NumValenceElectrons",
+        "NumAromaticRings",
+        "TPSA",
+        "LabuteASA",
+        "BalabanJ",
+        "BertzCT"
+    ]
+}

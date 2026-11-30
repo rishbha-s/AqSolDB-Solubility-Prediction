@@ -1,0 +1,15 @@
+Model,Tolerance_Percent,N_Features,Representation,RMSE,RMSE_Change_Percent,Reduction_Percent
+Extra Trees Selection + Gradient Boosting,1,13.0,Original Descriptors,1.170536267957894,0.47144721423106883,23.52941176470588
+Extra Trees Selection + Gradient Boosting,5,7.0,Original Descriptors,1.2207913103728196,4.785022948239659,58.82352941176471
+Extra Trees Selection + Linear Regression,1,14.0,Original Descriptors,1.6833916079830373,0.2275578631700137,17.647058823529413
+Extra Trees Selection + Linear Regression,5,5.0,Original Descriptors,1.7537380225528676,4.415917424503446,70.58823529411765
+PCA + Gradient Boosting,1,,Latent Components,,,
+PCA + Gradient Boosting,5,10.0,Latent Components,1.2200545788930843,4.721786566759212,41.17647058823529
+PCA + Linear Regression,1,15.0,Latent Components,1.6909271731070135,0.6762183447319492,11.76470588235294
+PCA + Linear Regression,5,7.0,Latent Components,1.7588334209664769,4.719292668216246,58.82352941176471
+PLS Regression,1,9.0,Latent Components,1.692923674691211,0.7950881769831941,47.05882352941176
+PLS Regression,5,4.0,Latent Components,1.7338584240684352,3.2323047713654462,76.47058823529412
+SelectKBest + Gradient Boosting,1,16.0,Original Descriptors,1.1754255715543767,0.8911141836837722,5.88235294117647
+SelectKBest + Gradient Boosting,5,12.0,Original Descriptors,1.206745778596308,3.579443127170534,29.411764705882355
+SelectKBest + Linear Regression,1,9.0,Original Descriptors,1.6943356153364846,0.8791537990597176,47.05882352941176
+SelectKBest + Linear Regression,5,5.0,Original Descriptors,1.7546140055497876,4.468072630751707,70.58823529411765

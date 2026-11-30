@@ -1,0 +1,10 @@
+Feature,Property,Observed_Relationship,Chemical_Interpretation,Agreement,Mean_Importance_Full,Mean_Abs_SHAP_Full,SHAP_Rank_Full,SHAP_Direction_Full
+MolLogP,Lipophilicity,Strongly negative,Greater lipophilicity generally reduces favorable interactions with water.,Consistent,1.4424101843760773,1.3768106049455002,1,-0.9685432895542195
+BertzCT,Structural complexity,Predominantly negative,"Complexity may capture differences in molecular size, aromaticity and structural properties.",Context-dependent,0.1692523786786715,0.2827436403664,2,-0.8507202355232625
+MolWt,Molecular size,Predominantly negative,"Larger molecules often have lower aqueous solubility, depending on structure and polarity.",Generally consistent,0.21823613067286907,0.19018785697181478,3,-0.8816617137919437
+TPSA,Polar surface area,Nonmonotonic,"Polarity can favor hydration, but correlations with size and solid-state properties complicate the learned relationship.",Partially unexpected,0.10201249208823489,0.1798830915151035,4,-0.539435443097506
+BalabanJ,Molecular topology,Nonlinear,Graph topology captures structural information without a universal direction of solubility effect.,Context-dependent,0.08346690616524306,0.11728172662938122,5,-0.07485058869483348
+NumHDonors,Hydrogen bond donors,Positive in full model,Hydrogen bond donors may improve interactions with water but can also influence crystal packing.,Generally consistent,0.033405429429666504,0.09972282230676299,6,0.8444583009747579
+MolMR,Molar refractivity,Nonlinear and model-dependent,Refractivity reflects molecular polarizability and volume and is correlated with size descriptors.,Context-dependent,0.06982368861471193,0.09845649801993618,7,-0.1825552106157322
+NumValenceElectrons,Electronic composition,Positive SHAP trend,Strong correlation with molecular size limits independent chemical interpretation.,Context-dependent,0.03825849210181245,0.08898992030119725,8,0.8806789504688751
+NumHAcceptors,Hydrogen bond acceptors,Weak and model-dependent,Hydrogen bond acceptors can influence hydration and intermolecular interactions.,Context-dependent,0.010100388368244192,0.0353106615914434,12,0.0407480918937083
