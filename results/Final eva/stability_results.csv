@@ -1,0 +1,51 @@
+Split,Seed,Model,RMSE,Rank
+Connectivity,1,Ridge,1.7728322234466432,5.0
+Connectivity,1,Random Forest,1.1286329405481166,3.0
+Connectivity,1,Extra Trees,1.105955403577299,1.0
+Connectivity,1,Gradient Boosting,1.1286282108343717,2.0
+Connectivity,1,GB (10 descriptors),1.160892555379424,4.0
+Connectivity,2,Ridge,1.6212338906001995,5.0
+Connectivity,2,Random Forest,1.0898613965339197,2.0
+Connectivity,2,Extra Trees,1.0778350887860964,1.0
+Connectivity,2,Gradient Boosting,1.0965412886757853,3.0
+Connectivity,2,GB (10 descriptors),1.1122817313492266,4.0
+Connectivity,3,Ridge,1.6539481526275768,5.0
+Connectivity,3,Random Forest,1.1310034649696532,3.0
+Connectivity,3,Extra Trees,1.1113064436662756,1.0
+Connectivity,3,Gradient Boosting,1.1303262442064135,2.0
+Connectivity,3,GB (10 descriptors),1.1319953755758094,4.0
+Connectivity,4,Ridge,1.7857301479820236,5.0
+Connectivity,4,Random Forest,1.0902010502016595,2.0
+Connectivity,4,Extra Trees,1.0647042095814632,1.0
+Connectivity,4,Gradient Boosting,1.1007365124269428,3.0
+Connectivity,4,GB (10 descriptors),1.1128875638979319,4.0
+Connectivity,5,Ridge,1.6689045440034842,5.0
+Connectivity,5,Random Forest,1.1535630560761683,3.0
+Connectivity,5,Extra Trees,1.1460850929774276,1.0
+Connectivity,5,Gradient Boosting,1.1500895030720633,2.0
+Connectivity,5,GB (10 descriptors),1.170450126543394,4.0
+Scaffold,1,Ridge,1.829168613625479,5.0
+Scaffold,1,Random Forest,1.150174372922962,3.0
+Scaffold,1,Extra Trees,1.1327786815995384,1.0
+Scaffold,1,Gradient Boosting,1.147204917772425,2.0
+Scaffold,1,GB (10 descriptors),1.1662330043374802,4.0
+Scaffold,2,Ridge,1.5995130835084523,5.0
+Scaffold,2,Random Forest,1.0813962638824646,2.0
+Scaffold,2,Extra Trees,1.069491113627554,1.0
+Scaffold,2,Gradient Boosting,1.084185924449108,3.0
+Scaffold,2,GB (10 descriptors),1.0984862466007528,4.0
+Scaffold,3,Ridge,1.725577458736341,5.0
+Scaffold,3,Random Forest,1.257864697608237,4.0
+Scaffold,3,Extra Trees,1.2276246927534737,1.0
+Scaffold,3,Gradient Boosting,1.228238360685773,2.0
+Scaffold,3,GB (10 descriptors),1.246547791702526,3.0
+Scaffold,4,Ridge,1.4735471786383627,5.0
+Scaffold,4,Random Forest,1.075760223169026,4.0
+Scaffold,4,Extra Trees,1.075118519133533,3.0
+Scaffold,4,Gradient Boosting,1.0586137194620617,1.0
+Scaffold,4,GB (10 descriptors),1.0701157612471186,2.0
+Scaffold,5,Ridge,1.8439896489696495,5.0
+Scaffold,5,Random Forest,1.3363611416269878,4.0
+Scaffold,5,Extra Trees,1.325426391761856,1.0
+Scaffold,5,Gradient Boosting,1.3281498764913062,2.0
+Scaffold,5,GB (10 descriptors),1.3283645325382307,3.0

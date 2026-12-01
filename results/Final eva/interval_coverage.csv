@@ -1,0 +1,17 @@
+Split,Model,Calibration,Coverage_Percent,Interval_Width
+Connectivity,Linear Regression,Grouped,87.57455268389663,4.843323910464177
+Connectivity,Linear Regression,Random rows,89.01590457256461,5.097953030079493
+Connectivity,Extra Trees,Grouped,87.62425447316103,3.2813268307821635
+Connectivity,Extra Trees,Random rows,88.66799204771371,3.4854008991489973
+Connectivity,Gradient Boosting,Grouped,87.92246520874751,3.41137185239052
+Connectivity,Gradient Boosting,Random rows,87.92246520874751,3.494008790660277
+Connectivity,GB (10 descriptors),Grouped,88.32007952286283,3.515171307295781
+Connectivity,GB (10 descriptors),Random rows,88.07157057654076,3.5695092378548754
+Scaffold,Linear Regression,Grouped,92.33737596471885,5.8314616912702375
+Scaffold,Linear Regression,Random rows,89.0297684674752,5.119969666703411
+Scaffold,Extra Trees,Grouped,90.68357221609702,4.077862347306105
+Scaffold,Extra Trees,Random rows,85.83241455347299,3.286332732969832
+Scaffold,Gradient Boosting,Grouped,90.35281146637266,4.113565059124335
+Scaffold,Gradient Boosting,Random rows,86.49393605292171,3.433887567143783
+Scaffold,GB (10 descriptors),Grouped,91.2348401323043,4.206326921297732
+Scaffold,GB (10 descriptors),Random rows,86.87982359426681,3.5791958765604583

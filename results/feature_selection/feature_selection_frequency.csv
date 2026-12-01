@@ -1,0 +1,103 @@
+Method,N_Features,Feature,Folds_Selected,Selection_Frequency
+SelectKBest,7,MolWt,5,1.0
+SelectKBest,7,MolLogP,5,1.0
+SelectKBest,7,MolMR,5,1.0
+SelectKBest,7,HeavyAtomCount,5,1.0
+SelectKBest,7,NumHAcceptors,0,0.0
+SelectKBest,7,NumHDonors,0,0.0
+SelectKBest,7,NumHeteroatoms,0,0.0
+SelectKBest,7,NumRotatableBonds,0,0.0
+SelectKBest,7,NumValenceElectrons,4,0.8
+SelectKBest,7,NumAromaticRings,3,0.6
+SelectKBest,7,NumSaturatedRings,0,0.0
+SelectKBest,7,NumAliphaticRings,0,0.0
+SelectKBest,7,RingCount,4,0.8
+SelectKBest,7,TPSA,0,0.0
+SelectKBest,7,LabuteASA,4,0.8
+SelectKBest,7,BalabanJ,0,0.0
+SelectKBest,7,BertzCT,0,0.0
+SelectKBest,10,MolWt,5,1.0
+SelectKBest,10,MolLogP,5,1.0
+SelectKBest,10,MolMR,5,1.0
+SelectKBest,10,HeavyAtomCount,5,1.0
+SelectKBest,10,NumHAcceptors,0,0.0
+SelectKBest,10,NumHDonors,1,0.2
+SelectKBest,10,NumHeteroatoms,0,0.0
+SelectKBest,10,NumRotatableBonds,4,0.8
+SelectKBest,10,NumValenceElectrons,5,1.0
+SelectKBest,10,NumAromaticRings,5,1.0
+SelectKBest,10,NumSaturatedRings,0,0.0
+SelectKBest,10,NumAliphaticRings,0,0.0
+SelectKBest,10,RingCount,5,1.0
+SelectKBest,10,TPSA,0,0.0
+SelectKBest,10,LabuteASA,5,1.0
+SelectKBest,10,BalabanJ,0,0.0
+SelectKBest,10,BertzCT,5,1.0
+SelectKBest,13,MolWt,5,1.0
+SelectKBest,13,MolLogP,5,1.0
+SelectKBest,13,MolMR,5,1.0
+SelectKBest,13,HeavyAtomCount,5,1.0
+SelectKBest,13,NumHAcceptors,0,0.0
+SelectKBest,13,NumHDonors,5,1.0
+SelectKBest,13,NumHeteroatoms,0,0.0
+SelectKBest,13,NumRotatableBonds,5,1.0
+SelectKBest,13,NumValenceElectrons,5,1.0
+SelectKBest,13,NumAromaticRings,5,1.0
+SelectKBest,13,NumSaturatedRings,0,0.0
+SelectKBest,13,NumAliphaticRings,5,1.0
+SelectKBest,13,RingCount,5,1.0
+SelectKBest,13,TPSA,5,1.0
+SelectKBest,13,LabuteASA,5,1.0
+SelectKBest,13,BalabanJ,0,0.0
+SelectKBest,13,BertzCT,5,1.0
+Extra Trees,7,MolWt,5,1.0
+Extra Trees,7,MolLogP,5,1.0
+Extra Trees,7,MolMR,5,1.0
+Extra Trees,7,HeavyAtomCount,2,0.4
+Extra Trees,7,NumHAcceptors,4,0.8
+Extra Trees,7,NumHDonors,0,0.0
+Extra Trees,7,NumHeteroatoms,0,0.0
+Extra Trees,7,NumRotatableBonds,0,0.0
+Extra Trees,7,NumValenceElectrons,0,0.0
+Extra Trees,7,NumAromaticRings,1,0.2
+Extra Trees,7,NumSaturatedRings,0,0.0
+Extra Trees,7,NumAliphaticRings,0,0.0
+Extra Trees,7,RingCount,0,0.0
+Extra Trees,7,TPSA,2,0.4
+Extra Trees,7,LabuteASA,5,1.0
+Extra Trees,7,BalabanJ,5,1.0
+Extra Trees,7,BertzCT,1,0.2
+Extra Trees,10,MolWt,5,1.0
+Extra Trees,10,MolLogP,5,1.0
+Extra Trees,10,MolMR,5,1.0
+Extra Trees,10,HeavyAtomCount,4,0.8
+Extra Trees,10,NumHAcceptors,5,1.0
+Extra Trees,10,NumHDonors,0,0.0
+Extra Trees,10,NumHeteroatoms,0,0.0
+Extra Trees,10,NumRotatableBonds,0,0.0
+Extra Trees,10,NumValenceElectrons,5,1.0
+Extra Trees,10,NumAromaticRings,1,0.2
+Extra Trees,10,NumSaturatedRings,0,0.0
+Extra Trees,10,NumAliphaticRings,0,0.0
+Extra Trees,10,RingCount,0,0.0
+Extra Trees,10,TPSA,5,1.0
+Extra Trees,10,LabuteASA,5,1.0
+Extra Trees,10,BalabanJ,5,1.0
+Extra Trees,10,BertzCT,5,1.0
+Extra Trees,13,MolWt,5,1.0
+Extra Trees,13,MolLogP,5,1.0
+Extra Trees,13,MolMR,5,1.0
+Extra Trees,13,HeavyAtomCount,5,1.0
+Extra Trees,13,NumHAcceptors,5,1.0
+Extra Trees,13,NumHDonors,5,1.0
+Extra Trees,13,NumHeteroatoms,5,1.0
+Extra Trees,13,NumRotatableBonds,0,0.0
+Extra Trees,13,NumValenceElectrons,5,1.0
+Extra Trees,13,NumAromaticRings,5,1.0
+Extra Trees,13,NumSaturatedRings,0,0.0
+Extra Trees,13,NumAliphaticRings,0,0.0
+Extra Trees,13,RingCount,0,0.0
+Extra Trees,13,TPSA,5,1.0
+Extra Trees,13,LabuteASA,5,1.0
+Extra Trees,13,BalabanJ,5,1.0
+Extra Trees,13,BertzCT,5,1.0

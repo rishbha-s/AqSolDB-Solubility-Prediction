@@ -1,0 +1,9 @@
+Split,LogS_Band,N,Coverage_Percent
+Connectivity,< -6,209,69.377990430622
+Connectivity,-6 to -4,344,86.33720930232558
+Connectivity,-4 to -2,662,91.23867069486404
+Connectivity,> -2,797,90.71518193224593
+Scaffold,< -6,259,80.3088803088803
+Scaffold,-6 to -4,378,90.21164021164022
+Scaffold,-4 to -2,515,93.98058252427185
+Scaffold,> -2,662,91.54078549848943
