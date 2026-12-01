@@ -1,0 +1,16 @@
+{
+    "random_seed": 42,
+    "final_model": "Gradient Boosting",
+    "bootstrap_resamples": 1000,
+    "interval_level": 0.9,
+    "stability_seeds": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "sklearn_version": "1.6.1"
+}
