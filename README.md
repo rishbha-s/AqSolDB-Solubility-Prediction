@@ -103,7 +103,7 @@ Sorkun, M. C., Khetan, A., & Er, S. (2019). AqSolDB, a curated reference set of 
 
 https://doi.org/10.1038/s41597-019-0151-1
 
-## Author
+## Author(s)
 
 Rishbha Singh  
 M.S. in Data Analytics for Science  
