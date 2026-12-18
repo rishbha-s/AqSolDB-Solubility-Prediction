@@ -14,7 +14,7 @@ AqSolDB is a publicly available dataset containing 9,982 unique chemical compoun
 - **Input features:** 17 molecular descriptors
 - **Domain:** Cheminformatics and molecular property prediction
 
-[Original Dataset](https://doi.org/10.7910/DVN/OVHAW8)
+[Original Dataset]([https://doi.org/10.7910/DVN/OVHAW8](https://www.kaggle.com/datasets/sorkun/aqsoldb-a-curated-aqueous-solubility-dataset?resource=download))
 
 ## Methodology
 
